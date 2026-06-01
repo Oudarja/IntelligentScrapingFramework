@@ -22,9 +22,9 @@ chrome_profile/
 
 # Cookies & sessions
 
-*_cookies.txt
-cookies.txt
-*.cookies
+# *_cookies.txt
+# cookies.txt
+# *.cookies
 
 # Environment variables
 
