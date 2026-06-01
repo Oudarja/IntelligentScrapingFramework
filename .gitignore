@@ -1,0 +1,73 @@
+# Python cache
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.medx
+# IDEs
+
+.vscode/
+.idea/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Selenium browser profiles
+
+chrome_profile/
+
+# Cookies & sessions
+
+*_cookies.txt
+cookies.txt
+*.cookies
+
+# Environment variables
+
+.env
+.env.*
+
+# Logs
+
+*.log
+logs/
+
+# Databases
+
+*.db
+*.sqlite
+*.sqlite3
+
+# Build artifacts
+
+build/
+dist/
+*.egg-info/
+
+# Testing
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary files
+
+*.tmp
+*.temp
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# SQL dumps
+
+*.sql
+
+# Local configs
+
+config.local.py
+local_settings.py
