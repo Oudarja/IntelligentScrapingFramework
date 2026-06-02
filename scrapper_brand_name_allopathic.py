@@ -23,7 +23,7 @@ def get_db_connection():
         connection = mysql.connector.connect(
             host="localhost",
             user="root",
-            password="root123",
+            password="",
             database="MedEx_db",
             port=3306
         )
@@ -260,7 +260,7 @@ def scrape_allopathic(conn, handle_f_key, page_number):
 
     # anti-detection (valid + useful)
     options.add_argument("--disable-blink-features=AutomationControlled")
-    options.add_argument("--user-data-dir=./chrome_profile")
+    # options.add_argument("--user-data-dir=./chrome_profile")
 
     options.add_experimental_option("excludeSwitches", ["enable-automation"])
     options.add_experimental_option("useAutomationExtension", False)
@@ -510,8 +510,8 @@ if __name__ == "__main__":
     if conn is None:
         exit()
     
-    handle_f_key = 3388
-    page_number = 114
+    handle_f_key = 3808
+    page_number = 128
 
     scrape_allopathic(conn, handle_f_key, page_number)
 
